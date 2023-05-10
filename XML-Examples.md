@@ -1,0 +1,41 @@
+``<dashboard>
+  <label>XML Examples</label>
+  <row depends="$alwaysHideCSS$">
+    <panel>
+      <html>
+      <style>
+        .dashboard-row .dashboard-panel {
+          border: 2px black solid;
+          border-spacing: 5px !important;
+          border-top-left-radius: 15px;
+          border-top-right-radius: 15px;
+          border-bottom-right-radius: 15px;
+          border-bottom-left-radius: 15px;
+          }
+      </style>      
+    </html>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Table Frame</title>
+      <table>
+        <search>
+          <query>index=_internal
+| fields host source sourcetype
+| stats values(*) as * by host source sourcetype</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+          <sampleRatio>1</sampleRatio>
+        </search>
+        <option name="count">20</option>
+        <option name="dataOverlayMode">none</option>
+        <option name="drilldown">none</option>
+        <option name="percentagesRow">false</option>
+        <option name="rowNumbers">false</option>
+        <option name="totalsRow">false</option>
+        <option name="wrap">true</option>
+      </table>
+    </panel>
+  </row>
+</dashboard>``
