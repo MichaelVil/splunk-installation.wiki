@@ -1,4 +1,5 @@
-``<dashboard>
+```
+<dashboard>
   <label>XML Examples</label>
   <row depends="$alwaysHideCSS$">
     <panel>
@@ -38,4 +39,5 @@
       </table>
     </panel>
   </row>
-</dashboard>``
+</dashboard>
+```
