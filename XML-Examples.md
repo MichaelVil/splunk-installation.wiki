@@ -1,9 +1,10 @@
 ```
-<dashboard>
+<dashboard version="1.1">
   <label>XML Examples</label>
   <row depends="$alwaysHideCSS$">
     <panel>
       <html>
+<!--table frame-->
       <style>
         .dashboard-row .dashboard-panel {
           border: 2px black solid;
@@ -13,7 +14,7 @@
           border-bottom-right-radius: 15px;
           border-bottom-left-radius: 15px;
           }
-      </style>      
+      </style>
     </html>
     </panel>
   </row>
