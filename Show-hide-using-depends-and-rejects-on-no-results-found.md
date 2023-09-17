@@ -1,5 +1,6 @@
+![Capture](https://github.com/MichaelVil/splunk-installation/assets/29435280/1392ae96-aab4-48dd-a165-e4895f2ff63d)
 ```
-<form>
+<form version="1.1">
   <label>Show hide using depends and rejects on no results found</label>
   <fieldset submitButton="false">
     <input type="time" token="tokTime" searchWhenChanged="true">
@@ -23,10 +24,12 @@
               <set token="show_html">true</set>
             </condition>
             <condition>
-              <unset token="show_html"/>
+              <unset token="show_html"></unset>
             </condition>
-          </progress>         
+          </progress>
         </search>
+        <option name="charting.axisTitleX.visibility">collapsed</option>
+        <option name="charting.axisTitleY.visibility">collapsed</option>
       </chart>
       <html depends="$show_html$">
          <div style="font-weight:bold;font-size:150%;text-align:center;color:red">
