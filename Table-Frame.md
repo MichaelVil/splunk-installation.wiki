@@ -1,6 +1,8 @@
+![image](https://github.com/MichaelVil/splunk-installation/assets/29435280/955d4e68-e86b-4a61-a24a-26d0a9d6804f)
+
 ```
 <dashboard version="1.1">
-  <label>XML Examples</label>
+  <label>Table Frame</label>
   <row depends="$alwaysHideCSS$">
     <panel>
       <html>
