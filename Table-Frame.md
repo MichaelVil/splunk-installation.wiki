@@ -4,8 +4,7 @@
   <row depends="$alwaysHideCSS$">
     <panel>
       <html>
-<!--table frame-->
-      <style>
+        <style>
         .dashboard-row .dashboard-panel {
           border: 2px black solid;
           border-spacing: 5px !important;
@@ -14,8 +13,8 @@
           border-bottom-right-radius: 15px;
           border-bottom-left-radius: 15px;
           }
-      </style>
-    </html>
+        </style>
+      </html>
     </panel>
   </row>
   <row>
