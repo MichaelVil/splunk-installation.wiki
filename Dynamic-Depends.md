@@ -1,6 +1,6 @@
 ![image](https://github.com/MichaelVil/splunk-installation/assets/29435280/80b4a3e0-eca4-48e3-baf5-1153fe9c508f)
 
-
+```
 <dashboard version="1.1">
   <label>Dynamic Depends</label>
   <row>
@@ -128,3 +128,4 @@
     </panel>
   </row>
 </dashboard>
+```
