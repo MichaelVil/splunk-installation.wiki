@@ -15,6 +15,20 @@
           border-bottom-right-radius: 15px;
           border-bottom-left-radius: 15px;
           }
+
+        #table1 div [data-view="views/shared/results_table/ResultsTableMaster"]{
+          overflow-y: auto !important;
+          height: 300px !important;
+        }
+        #table1 div [data-view="views/shared/results_table/ResultsTableMaster"] table{
+        border-collapse: collapse !important;
+          width: 10px !important;
+        }
+        #table1 div [data-view="views/shared/results_table/ResultsTableMaster"] th {
+          position: sticky !important;
+          text-align: left !important;
+          top: 0 !important;
+        }
         </style>
       </html>
     </panel>
@@ -22,7 +36,7 @@
   <row>
     <panel>
       <title>Table Frame</title>
-      <table>
+      <table id="table1">
         <search>
           <query>index=_internal
 | fields host source sourcetype
