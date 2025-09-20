@@ -1,6 +1,6 @@
 ```
 <dashboard version="1.1" theme="light">
-  <label>Custom Time Click Example</label>
+  <label>Drilldown by clickable time and value 2</label>
   <search id="base">
     <query>index=_internal
 | fields host source sourcetype</query>
